@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+
+# Project specific
+backend/uploads/
+backend/data/customers/
+backend/static/*.jpg
+backend/static/*.png
+backend/static/temp/
+
+# OS
+.DS_Store
+Thumbs.db
+*.exe
+*.msi
+
+# Node (if frontend uses it)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Keep data structure but ignore actual customer data
+!backend/data/
+!backend/uploads/
+backend/data/customers/*
+!backend/data/customers/.gitkeep
+!backend/uploads/.gitkeep
+
+# Environment specific
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials
+secrets.json
+credentials.json
+api_keys.txt
